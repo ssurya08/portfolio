@@ -75,7 +75,7 @@ export const Projects = () => (
     <div className="grid gap-5 lg:grid-cols-2">
       {projects.map((p) => (
         <article key={p.name} className={`${card} flex flex-col`}>
-          {p.screenshot ? <img src={p.screenshot} alt={`Screenshot of ${p.name}`} loading="lazy" className="aspect-video rounded object-cover" />
+          {p.screenshot === null ? null : p.screenshot ? <img src={p.screenshot} alt={`Screenshot of ${p.name}`} loading="lazy" className="h-auto w-full rounded" />
             : <div className="flex aspect-video items-center justify-center gap-2 rounded border border-dashed border-line text-sm text-muted"><ImageIcon size={18} aria-hidden />Screenshot coming soon</div>}
           <h3 className="mt-5 text-xl font-medium">{p.name}</h3>
           <p className="mt-1 text-sm text-accent">{p.context}</p>

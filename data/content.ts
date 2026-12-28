@@ -81,7 +81,7 @@ export const projects = [
       "Implemented features that help users track and manage their finances.",
       "Applied programming and software development concepts to a practical problem.",
     ],
-    screenshot: "", // e.g. "/budget.png"
+    screenshot: "/budget.png",
     details: "Java desktop app with a Swing interface, built around three classes (TeenBudgetTracker, Month and Transaction). Saves data locally as CSV and works offline.",
     repo: "https://github.com/sssurya08/teen-budget-tracker-ia", demo: "",
     writeup: "https://docs.google.com/document/d/1XCt70yGYp_xz1Je9SZ_rVWxn__2-zcrKmdTB-KUbPDY/view",
@@ -94,7 +94,7 @@ export const projects = [
       "Built and tested functionality for analyzing tweets and predicting stock movements.",
       "Helped refine and improve the application.",
     ],
-    screenshot: "",
+    screenshot: null, // null hides the image area
     details: "Add the models, data, evaluation approach, and your own contribution.",
     repo: "", demo: "", writeup: "",
   },
